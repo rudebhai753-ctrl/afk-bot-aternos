@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": " Glint-mc.aternos.me",
+    "ip": "bass.aternos.host:12632",
     "port": 12632,
     "version": "1.21.11"
   },
