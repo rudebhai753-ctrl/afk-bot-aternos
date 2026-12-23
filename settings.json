@@ -1,12 +1,12 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "DbgamingLive",
+    "username": "MR.BOT",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "Glint-mc.aternos.me",
+    "ip": "bonytail.aternos.host",
     "port": 12632,
     "version": "1.21.11"
   },
