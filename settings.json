@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Glint-mc.aternos.me",
+    "ip": "cusk.aternos.host",
     "port": 12632,
     "version": "1.21.11"
   },
