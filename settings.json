@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "bass.aternos.host",
+    "ip": "blowfish.aternos.host",
     "port": 12632,
-    "version": "1.21.11"
+    "version": "26.4.1"
   },
   "position": {
     "enabled": true,
