@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "blowfish.aternos.host",
+    "ip": "bowfin.aternos.host",
     "port": 12632,
     "version": "1.21.11"
   },
