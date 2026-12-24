@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "bowfin.aternos.host",
+    "ip": "blenny.aternos.host",
     "port": 12632,
     "version": "1.21.11"
   },
