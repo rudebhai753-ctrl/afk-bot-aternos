@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "cusk.aternos.host",
+    "ip": "jewelfish.aternos.host",
     "port": 12632,
     "version": "1.21.11"
   },
