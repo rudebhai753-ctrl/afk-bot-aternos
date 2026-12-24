@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "MR.BOT",
+    "username": "GLINTMC.BOT",
     "password": "",
     "type": "offline"
   },
   "server": {
     "ip": "blowfish.aternos.host",
     "port": 12632,
-    "version": "26.4.1"
+    "version": "1.21.11"
   },
   "position": {
     "enabled": true,
