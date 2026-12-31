@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "flagfin.aternos.host",
-    "port": 12632,
+    "ip": "catla.aternos.host",
+    "port": 59163,
     "version": "1.21.11"
   },
   "position": {
