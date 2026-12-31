@@ -1,12 +1,12 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "GLINTMC.BOT",
+    "username": "SHERU.BHAI",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "catla.aternos.host",
+    "ip": "whiting.aternos.host",
     "port": 59163,
     "version": "1.21.11"
   },
