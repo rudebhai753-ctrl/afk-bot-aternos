@@ -1,12 +1,12 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "SHERU_BHAI12",
+    "username": "SHERU_BHAI",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "barbel.aternos.host",
+    "ip": "luderick.aternos.host",
     "port": 59163,
     "version": "1.21.11"
   },
