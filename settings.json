@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "onager.aternos.host",
+    "ip": "bristlemouth.aternos.host",
     "port": 59163,
     "version": "1.21.11"
   },
