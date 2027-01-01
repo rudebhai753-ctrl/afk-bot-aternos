@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "bristlemouth.aternos.host",
+    "ip": "barbel.aternos.host",
     "port": 59163,
     "version": "1.21.11"
   },
